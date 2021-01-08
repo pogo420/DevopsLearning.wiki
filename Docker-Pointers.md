@@ -22,3 +22,6 @@ if update is in separate line it might be cached.
    * ***Reason: Change in source code will not rebuilt everything but use cache.***
 * ***Use tag name over latest***
 * ***Docker process should be completely independent of any other container.***
+* ENV and EXPOSE should be declared before we use it or end of docker file.
+* ***Volumes during run not build.***
+
