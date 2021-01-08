@@ -20,3 +20,5 @@ if update is in separate line it might be cached.
    * install those files.
    * copy source code.
    * ***Reason: Change in source code will not rebuilt everything but use cache.***
+* ***Use tag name over latest***
+* ***Docker process should be completely independent of any other container.***
