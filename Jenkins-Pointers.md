@@ -14,4 +14,5 @@ Pointers:
 |Folder/pipeline| Visible in pipeline where it's defined|
 
 * We can run pipelines for selected branch by giving regex in discover branches.
+* declarative version of jenkins file is used(Not as powerful as scripted groovy but easy to use) mostly.
 
