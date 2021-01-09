@@ -22,3 +22,4 @@ Pointers:
 * We can also restart a stage as well in a pipeline.
 * We can trigger build by push notification or polling. Actually both are configured as VCS push can be non reliable some times.
 * Best approach is copy from existing pipelines. In projects.
+***
