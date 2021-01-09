@@ -29,4 +29,7 @@ Pointers:
    * success
    * failure
 
-* _when_ block is used for managing conditions for stage. If expression inside when is true that stage is executed.
+* _when_ block is used in managing conditions for stage. If expression inside _when_ is true that stage is executed.
+* Stages are executed in parallel if _parallel_ block is used.
+* Check this [link](https://medium.com/@MichaKutz/conditionals-in-a-declarative-pipeline-jenkinsfile-d1a4a44e93bb) for conditionals.
+
