@@ -28,3 +28,5 @@ Pointers:
    * always
    * success
    * failure
+
+* _when_ block is used for managing conditions for stage. If expression inside when is true that stage is executed.
