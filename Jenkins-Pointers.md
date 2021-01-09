@@ -33,4 +33,14 @@ Pointers:
 * _when_ block is used in managing conditions for stage. If expression inside _when_ is true that stage is executed.
 * Stages are executed in parallel if _parallel_ block is used.
 * Check this [link](https://medium.com/@MichaKutz/conditionals-in-a-declarative-pipeline-jenkinsfile-d1a4a44e93bb) for conditionals.
-
+***
+***Env variables*** 
+* Quick check for jenkins builtin variables: `jenkins_server_url/env-vars`
+* To define in pipeline use 
+```
+environment{
+    ENVVAL = "data"
+    ENVVAL2 = credentials("cred_id")
+}
+```
+* **Use double quotes to substitute environmental varables** example -> `"mysql:$TAG_NAME"`
