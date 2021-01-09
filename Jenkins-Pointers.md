@@ -44,3 +44,4 @@ environment{
 }
 ```
 * **Use double quotes to substitute environmental varables** example -> `"mysql:$TAG_NAME"`
+* environmental block be defined outside _stages_ or inside _stage_
