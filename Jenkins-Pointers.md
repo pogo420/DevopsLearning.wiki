@@ -17,6 +17,6 @@ Pointers:
 * declarative version of jenkins file is used(Not as powerful as scripted groovy but easy to use) mostly.
 * **What is _agent_ in Pipeline?**
    * It's an environment, where we execute the pipeline. More relevant in Jenkins hosted in cluster.
-* **How to test Jenkins file without check in and run?**
+* **How to test Jenkins file without checked in?**
    * Go to build history, click build and go to replay, modify the Jenkinsfile and check the behavior. 
 
