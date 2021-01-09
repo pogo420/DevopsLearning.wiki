@@ -19,4 +19,4 @@ Pointers:
    * It's an environment, where we execute the pipeline. More relevant in Jenkins hosted in cluster.
 * **How to test Jenkins file without checked in?**
    * Go to build history, click build and go to replay, modify the Jenkinsfile and check the behavior. 
-
+* We can also restart a stage as well in a pipeline.
