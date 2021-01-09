@@ -15,4 +15,7 @@ Pointers:
 
 * We can run pipelines for selected branch by giving regex in discover branches.
 * declarative version of jenkins file is used(Not as powerful as scripted groovy but easy to use) mostly.
+* **What is _agent_ in Pipeline?**
+   * It's an environment, where we execute the pipeline. More relevant in Jenkins hosted in cluster.
+
 
