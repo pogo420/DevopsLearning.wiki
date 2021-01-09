@@ -24,6 +24,7 @@ Pointers:
 * We can trigger build by push notification or polling. Actually both are configured as VCS push can be non reliable some times.
 * Best approach is copy from existing pipelines. In projects.
 ***
+***Conditionals*** 
 * _post_ declaration Will be executed after the pipeline stages are executed and can have conditions:
    * always
    * success
