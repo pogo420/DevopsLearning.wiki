@@ -31,6 +31,7 @@ Pointers:
    * failure
 
 * _when_ block is used in managing conditions for stage. If expression inside _when_ is true that stage is executed.
+* _expression_ block is needed inside _when_ block for evaluation.
 * Stages are executed in parallel if _parallel_ block is used.
 * Check this [link](https://medium.com/@MichaKutz/conditionals-in-a-declarative-pipeline-jenkinsfile-d1a4a44e93bb) for conditionals.
 ***
@@ -48,3 +49,7 @@ environment{
 * When defined in stage its scope is within the stage.
 * IMP: `credentials` and `credentials binding` plugins are must for plugin operations.
 ***
+***Parameters***
+* Its used to receive external configurations in pipeline.
+* check the example [link](https://github.com/pogo420/DevopsLearning/blob/master/JenkinsLearning/Jenkinsfile).
+* When code is checked with parameters, _build with parameters_ is enabled. 
