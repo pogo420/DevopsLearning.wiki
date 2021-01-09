@@ -1,6 +1,12 @@
 Pointers:
 * Multi branch project is used mostly.
 * Credentials:
-   * Its a plugin.
-   * Credentials can be global and pipeline specific.
-   * Credentials can be user/password, secret file, etc.
+   * Its a plugin. check below for details.
+
+|Type| scope|
+|---|---|
+|System| Only admin not visible in pipeline|
+|Global| Visible in all pipelines|
+|Folder/pipeline| Visible in pipeline where it's defined|
+
+
