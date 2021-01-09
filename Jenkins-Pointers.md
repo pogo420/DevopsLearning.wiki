@@ -13,3 +13,4 @@ Pointers:
 |Global| Visible in all pipelines|
 |Folder/pipeline| Visible in pipeline where it's defined|
 
+* We can run pipelines for selected branch.
