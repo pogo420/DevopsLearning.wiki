@@ -2,11 +2,14 @@ Pointers:
 * Multi branch project is used mostly.
 * Credentials:
    * Its a plugin. check below for details.
+   * Popular cred type
+      * user/password.
+      * token.
+      * secret file.
 
 |Type| scope|
 |---|---|
 |System| Only admin not visible in pipeline|
 |Global| Visible in all pipelines|
 |Folder/pipeline| Visible in pipeline where it's defined|
-
 
