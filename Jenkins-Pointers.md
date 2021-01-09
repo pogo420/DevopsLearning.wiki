@@ -21,4 +21,4 @@ Pointers:
    * Go to build history, click build and go to replay, modify the Jenkinsfile and check the behavior. 
 * We can also restart a stage as well in a pipeline.
 * We can trigger build by push notification or polling.
-* Best approach is copy from existing pipelines. 
+* Best approach is copy from existing pipelines. In projects.
