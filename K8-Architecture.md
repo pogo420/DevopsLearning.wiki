@@ -22,6 +22,6 @@ For multiple master:
 * api server is load balanced.
 * Master has less resource than worker nodes.
 
-**Architecture:**
+**Architecture Diagram:**
 
 ![](https://github.com/pogo420/DevopsLearning/blob/master/images/k8-architecture.png)
