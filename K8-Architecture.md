@@ -1,17 +1,21 @@
-Nodes -> Master and slave. 
+Types of Nodes:
+* Master.
+* Slave. 
+
 Each node has multiple pods.
-3 processes are installed in each nodes.
-- container runtime 
+
+3 processes are installed in each nodes:
+- container runtime. 
 - kubelet: scheduling + running + starting pods based on configuration. Allocating resources(storage + compute) for pod.
 - kube proxy: forwards requests from service to pods.
 
-Master nodes takes care of all managing.
+Master nodes takes care of all managing:
+* Api server: Query + Updates + Create request.
+* scheduler: Which node for a instruction ? Notifies kubelet.
+* controller manager: Detect state changes,like pod failure etc. Notifies scheduler.
+* etcd: All changes are saved as key value pair. cluster brain.(NOT APPLICATION DATA).
 
-Api server| query + updates + create
-scheduler: which node for a instruction ? Notifies kubelet.
-controller manager. Detect state changes,like pod failure etc. Notifies scheduler.
-etcd. all changes are saved as key value pair. cluster brain.(NOT APPLICATION DATA).
-
-For multiple master, etcd becomes distributed and api server is load balanced.
-Master has less resource than worker nodes.
-
+For multiple master:
+* etcd becomes distributed. 
+* api server is load balanced.
+* Master has less resource than worker nodes.
