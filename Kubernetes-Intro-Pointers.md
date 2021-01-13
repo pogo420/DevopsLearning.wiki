@@ -17,6 +17,7 @@
    * Service:
       * K8 component with adds a permanent ip address to a pod (and its replicas).
       * With recreation of `Pod`: `Service` and ip address remains fixed.
+      * `Pods` send request to `service`, and its routed to appropriate pods via `kube proxy`. 
       * External service for outside communication. 
       * Internal service for inside communication.
    * Ingress:
