@@ -32,5 +32,15 @@
      * Mounting storage like docker volume.
      * HDD can be local machine or remote. 
      * K8 cluster does not manage any data persistence.
-   *  
+   *  Deployment:
+     * Helps in replication.
+     * We define replicas to maintain for a `pods`.
+     * Abstraction over `pods`.
+     * If a `pod` dies `service` will forward it to next alive containers.
+     * We can't replicate databases using deployment as databases have state.
+   * StatefulSet:
+     * For `stateful` application deployment like databases.
+     * It will replicate + scale stateful applications.
+     * Synchronize read/write across pods.
+     * practice: ***host db outside K8***
     
