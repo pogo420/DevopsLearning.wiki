@@ -42,4 +42,9 @@
      * It will replicate + scale stateful applications.
      * Synchronize read/write across pods.
      * practice: ***host db outside K8***
-    
+   * Job:
+     * Abstraction over pods.
+     * Perfect for one time batch jobs.
+   * CronJob:
+     * Abstraction over pods.
+     * Perfect for scheduled batch jobs.
