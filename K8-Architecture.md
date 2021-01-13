@@ -19,3 +19,7 @@ For multiple master:
 * etcd becomes distributed. 
 * api server is load balanced.
 * Master has less resource than worker nodes.
+
+**Architecture:**
+
+![](https://github.com/pogo420/DevopsLearning/blob/master/k8-architecture.png)
