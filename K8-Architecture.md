@@ -22,4 +22,4 @@ For multiple master:
 
 **Architecture:**
 
-![](https://github.com/pogo420/DevopsLearning/blob/master/k8-architecture.png)
+![](https://github.com/pogo420/DevopsLearning/blob/master/images/k8-architecture.png)
