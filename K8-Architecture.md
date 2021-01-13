@@ -1,3 +1,4 @@
+**Architecture Notes:**
 Types of Nodes:
 * Master.
 * Slave. 
