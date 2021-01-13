@@ -15,7 +15,7 @@
       * Each pod gets an ip address.
       * IP changes with re-creation of Pods.
    * Service:
-      * K8 component with adds a permanent ip address to a pod.
+      * K8 component with adds a permanent ip address to a pod (and its replicas).
       * With recreation of `Pod`: `Service` and ip address remains fixed.
       * External service for outside communication. 
       * Internal service for inside communication.
@@ -32,10 +32,9 @@
      * Mounting storage like docker volume.
      * HDD can be local machine or remote. 
      * K8 cluster does not manage any data persistence.
-   *  Deployment:
-     * Helps in replication.
-     * We define replicas to maintain for a `pods`.
-     * Abstraction over `pods`.
+   * Deployment:
+     * K8 component abstraction over creating `pods`.
+     * define replicas for a `pod` in a deployment.
      * If a `pod` dies `service` will forward it to next alive containers.
      * We can't replicate databases using deployment as databases have state.
    * StatefulSet:
