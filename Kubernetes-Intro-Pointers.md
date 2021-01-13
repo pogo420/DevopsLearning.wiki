@@ -1,0 +1,36 @@
+**Introduction**
+* Container Orchestration.
+* Ease in Micro services.
+* Advantages:
+   * No downtime.
+   * Scalability.
+   * Disaster recovery.
+***
+**K8 components:**
+   * Pod: 
+      * Smallest unit of k8 is a Pod. 
+      * Abstraction over container. We can use any container technology.
+      * pod : application 1:1 mostly. 
+      * Pod communicates with other pod with their internal IP address.
+      * Each pod gets an ip address.
+      * IP changes with re-creation of Pods.
+   * Service:
+      * K8 component with adds a permanent ip address to a pod.
+      * With recreation of `Pod`: `Service` and ip address remains fixed.
+      * External service for outside communication. 
+      * Internal service for inside communication.
+   * Ingress:
+     * K8 component for external traffic, takes care of protocols , security.
+   * ConfigMap:
+     * For external configuration of data used in pods.
+     * pods can can reference those values, we dot have to rebuild pods if config changes.
+   * Secret:
+     * To save encrypted data like values, files etc.
+     * reference in applications.
+   * Volumes:
+     * For persisted data.
+     * Mounting storage like docker volume.
+     * HDD can be local machine or remote. 
+     * K8 cluster does not manage any data persistence.
+   *  
+    
