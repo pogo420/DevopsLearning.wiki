@@ -29,3 +29,6 @@
 * `kubectl apply -f config_file.yaml`
 * we can add `--dy-run` to check for config file syntax and all.
 * namespace can be added by adding option `--namespace=<namespace_name>`
+
+**Getting deployment details in yaml**
+* `kubectl get deplyment deployment_name -o yaml`
