@@ -24,6 +24,7 @@
 
 **Delete operations:**
 * `kubectl delete <pods|deployment|service|jobs|others objects> object_name`
+* `kubectl delete -f config_name.yaml`
 
 **Executing config files**
 * `kubectl apply -f config_file.yaml`
