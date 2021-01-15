@@ -16,6 +16,9 @@
 **Checking logs:**
 * `kubectl logs <pod_name>`
 
+**Creating secret from file:**
+`kubectl create secret generic <secret-name> --from-file <path/to/secret-file>`
+
 **Checking state change of pods:**
 * `kubectl describe pod <pod_name>`
 
