@@ -7,6 +7,9 @@
 * use `--dry-run` in commands.
 * using dry run commands are run locally, no calls to API server is done. Mostly used for config file validation.
 
+**Namespace:**
+* All commands can be appended by option `--namespace=<namespace_name>`
+
 **Creating info:**
 * `kubectl create deployment --mage=<image_url>`
 
