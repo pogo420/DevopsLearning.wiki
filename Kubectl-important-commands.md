@@ -1,6 +1,6 @@
 **Getting info:**
 
-* `kubectl get <pods|deployment|service|jobs|others objects>`
+* `kubectl get <pods|deployment|service|jobs|others objects> object_name`
 
 **Local validation of configs**
 
@@ -16,5 +16,8 @@
 **Checking state change of pods:**
 * `kubectl describe pod <pod_name>`
 
-**Checking inside the pod**
+**Checking inside the pod:**
 * `kubectl exec -it <pod_name> -- bin/bash`
+
+**Delete operations:**
+* `kubectl delete <pods|deployment|service|jobs|others objects> object_name`
