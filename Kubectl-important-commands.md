@@ -36,3 +36,6 @@
 
 **Getting deployment details in yaml**
 * `kubectl get deplyment deployment_name -o yaml`
+
+**Creating secret from file:**
+* `kubectl create secret generic <secret-name> --from-file </path/to/secret/file>`
