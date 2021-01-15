@@ -11,5 +11,11 @@
 
 * `kubectl create deployments --mage=<image_url>`
 
+**Checking logs:**
 
+* `kubectl logs <pod_name>`
+
+**Checking state change of pods:**
+
+* `kubectl describe pod <pod_name>`
 
