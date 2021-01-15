@@ -1,14 +1,15 @@
 **Getting info:**
 
-`kubectl get <pods|deployments|service|jobs|others objects>`
+* `kubectl get <pods|deployments|service|jobs|others objects>`
 
 **Local validation of configs**
 
-use `--dry-run` in commands.
+* use `--dry-run` in commands.
+* using dry run commands are run locally, no calls to API server is done. Mostly used for config file validation.
 
 **Creating info:**
 
-`kubectl create deployments --mage=<image_url>`
+* `kubectl create deployments --mage=<image_url>`
 
 
 
