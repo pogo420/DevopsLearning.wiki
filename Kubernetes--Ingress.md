@@ -33,3 +33,4 @@ spec:
 ```
 
 * We can have multiple paths under a host as well like abc.com, abc.com/analytics, abc.com/test etc.
+* We can have multiple sub domains(host) under rules as well like abc.com, analytics.abc.com, test.abc.com etc.
