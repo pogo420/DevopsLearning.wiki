@@ -1,7 +1,7 @@
 Pointers:
 
 * External service: ip, port, http
-* Ingress. https + domain
+* Ingress. https + domain (We define rules, http forwarding to internal service)
 
 |Flow is|
 |---|
