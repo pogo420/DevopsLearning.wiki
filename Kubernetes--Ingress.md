@@ -11,3 +11,6 @@ Pointers:
 |app service|
 |pod|
 
+**How to add https?**
+* Create a tls secret. 
+* reference in ingress config.
