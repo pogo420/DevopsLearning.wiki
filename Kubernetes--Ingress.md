@@ -6,7 +6,7 @@ Pointers:
 |Flow is|
 |---|
 |Outside world|
-|ingress controller|
+|ingress controller(Third party-nginix)|
 |app ingress|
 |app service|
 |pod|
