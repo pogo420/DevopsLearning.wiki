@@ -10,6 +10,9 @@
 **Namespace:**
 * All commands can be appended by option `--namespace=<namespace_name>`
 
+**Component Under namespace:**
+* `kubectl api-resources --namespaced=true`
+
 **Creating info:**
 * `kubectl create deployment --mage=<image_url>`
 
