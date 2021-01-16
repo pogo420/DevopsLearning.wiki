@@ -13,7 +13,7 @@ Pointers:
 
 **How to add https?**
 * Create a tls secret. 
-* reference in ingress config.
+* reference in ingress config(Under specs with host details).
 
 **Sample**
 ```
