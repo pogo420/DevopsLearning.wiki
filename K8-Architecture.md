@@ -15,8 +15,8 @@ Cluster is collection of multiple nodes.
 
 Master nodes takes care of all managing:
 * Api server: Query + Updates + Create request.
-* scheduler: Which node for a instruction ?- Distributes instruction, Notifies kubelet.
-* controller manager: Detect state changes,like pod failure etc. Notifies scheduler.
+* scheduler: Which node for a instruction ? Distributes instruction, Notifies kubelet.
+* controller manager: Detect state changes,like pod failure etc. Notifies scheduler/ decision for new pods.
 * etcd: All changes are saved as key value pair. cluster brain.(NOT APPLICATION DATA).
 
 For multiple master:
