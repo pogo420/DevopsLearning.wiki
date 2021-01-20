@@ -9,8 +9,9 @@ There are three part of config file:
   metadata: # metadata can have only name and labels
     name: name_of_object
     labels:
-     app: object_id
-     type: bla bla(optional)
+     app: object_id(unique to object)
+     type: bla bla(optional for filtering)
+     # any key value under labels
   spec:
 ```
 
