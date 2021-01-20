@@ -6,6 +6,8 @@ Types of Nodes:
 
 Each node has multiple pods.
 
+Cluster is collection of multiple nodes.
+
 3 processes are installed in each nodes:
 - container runtime. 
 - kubelet: scheduling + running + starting pods based on configuration. Allocating resources(storage + compute) for pod.
