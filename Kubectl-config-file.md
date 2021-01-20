@@ -13,6 +13,9 @@ There are three part of config file:
      type: bla bla(optional for filtering)
      # any key value under labels
   spec:
+   containers:
+    - name: image  # dash means list item , containers is a list. 
+      image: path
 ```
 
 Status is checked continuously, if actual != desired then Kubernetes updated the objects based on the config.
