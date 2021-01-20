@@ -6,8 +6,11 @@ There are three part of config file:
 ```
   apiVersion:
   kind:
-  metadata:
-
+  metadata: # metadata can have only name and labels
+    name: name_of_object
+    labels:
+     app: object_id
+     type: bla bla(optional)
   spec:
 ```
 
