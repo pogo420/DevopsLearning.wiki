@@ -3,6 +3,9 @@
 * `kubectl get <pods|deployment|service|jobs|others objects> object_name`
 * Add `-o wide` flag for more details.
 
+**Edit existing infrastructure**
+* `kubectl <object_type> <object_id_or_name>`
+
 **Local validation of configs**
 
 * use `--dry-run` in commands.
