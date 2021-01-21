@@ -22,6 +22,7 @@
 
 **Checking logs:**
 * `kubectl logs <pod_name>`
+* Add `-f` for streaming logs.
 
 **Creating secret from file:**
 `kubectl create secret generic <secret-name> --from-file <path/to/secret-file>`
