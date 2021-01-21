@@ -1,5 +1,6 @@
 Pointers:
 * Replication of pods in single/multiple nodes.
+* Maintains the replica count. If count decreases it will create based on pod template definition.
 * sample:
 ```
 apiVersion: apps/v1
