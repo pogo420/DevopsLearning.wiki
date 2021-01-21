@@ -9,7 +9,7 @@ metadata:
   name: <replicaset name>
   labels:
      app: app-rc
-     type: front-end #1
+     type: front-end
 spec:
   template:
     <pod-metadata and specs>
@@ -17,5 +17,5 @@ spec:
   replicas: replica counts.
   selector:
     matchLabels:  # can be used for pods who's definition is not present in template.
-      type: front-end #1
+      type: <matching pod labels>
 ```
