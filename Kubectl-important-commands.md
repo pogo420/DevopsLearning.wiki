@@ -1,6 +1,7 @@
 **Getting info:**
 
 * `kubectl get <pods|deployment|service|jobs|others objects> object_name`
+* Add `-o wide` flag for more details.
 
 **Local validation of configs**
 
