@@ -48,7 +48,7 @@
 **Creating configs using imperative commands**
 * `kubectl run pod_name --image=image_name --dry-run=client -o yaml`
 * `kubectl create deployment <deployment-name> --image=image_name --dry-run=client -o yaml`
-* `kubectl create service <clusterip or loadbalancer> <service-name> --dry-run=client -o yaml`
+* `kubectl create service <clusterip or loadbalancer> <service-name> --tcp=port --dry-run=client -o yaml`
 
 **Creating secret from file:**
 * `kubectl create secret generic <secret-name> --from-file </path/to/secret/file>`
