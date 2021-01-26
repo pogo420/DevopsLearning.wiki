@@ -8,7 +8,7 @@
 
 **Local validation of configs**
 
-* use `--dry-run` in commands.
+* use `--dry-run=client` in commands.
 * using dry run commands are run locally, no calls to API server is done. Mostly used for config file validation.
 
 **Namespace:**
@@ -18,7 +18,7 @@
 * `kubectl api-resources --namespaced=true`
 
 **Creating info:**
-* `kubectl create deployment --mage=<image_url>`
+* `kubectl create deployment --image=<image_url>`
 
 **Checking logs:**
 * `kubectl logs <pod_name>`
@@ -44,6 +44,11 @@
 
 **Getting deployment details in yaml**
 * `kubectl get deplyment deployment_name -o yaml`
+
+**Creating configs using imperative commands**
+* `kubectl run pod_name --image=image_name --dry-run=client -o yaml`
+* `kubectl create deployment <deployment-name> --image=image_name --dry-run=client -o yaml`
+* `kubectl create service <clusterip or loadbalancer> <service-name> --dry-run=client -o yaml`
 
 **Creating secret from file:**
 * `kubectl create secret generic <secret-name> --from-file </path/to/secret/file>`
