@@ -15,3 +15,6 @@
 **How to create resources in a namespace?**
 * using `--namespace=<namespace_name>` flag in create command.
 * using `namespace: namespace_name` in `metadata` of config files.
+
+** Accessing service in another namespace**
+`<service_name>.<namespace_name>.svc.cluster.local`
