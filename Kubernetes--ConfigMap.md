@@ -1,6 +1,12 @@
 **ConfigMap**
 
 * Provides dynamic environmental variable support for containers.
+* Quick shortcut to create config files:
+
+`kubectl create configmap webapp-config-map --from-literal APP_COLOR=darkblue --dry-run=client -o yaml`
+
+`kubectl create configmap webapp-config-map --from-file /file/path --dry-run=client -o yaml`
+
 * We can use list of env variables from config map, like:
 ```
 envFrom:
