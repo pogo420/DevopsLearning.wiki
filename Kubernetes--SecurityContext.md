@@ -10,3 +10,4 @@ securityContext:
     add: []
 ```
 * Add the above snippet under `spec` for pod level and move it under item of `containers` for container level.
+* ***IMP: capabilities can be added in container level only***
