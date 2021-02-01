@@ -25,3 +25,10 @@ if update is in separate line it might be cached.
 * ENV and EXPOSE should be declared before we use it or end of docker file.
 * ***Volumes during run not during build.***
 
+**Docker security**
+* Docker host and container share same kernel.
+* Processes running in container can be seen in host with different user and process id.
+* We can mention USER <username> in docker file to make the user predictable.
+* Docker provides limited capabilities for the container users(capability.h).
+* If a docker container runs all process as root, In host it will be root as well but with limited capabilities.
+* We have ability to provide more capabilities during docker run. 
