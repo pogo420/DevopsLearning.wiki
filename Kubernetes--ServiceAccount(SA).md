@@ -9,3 +9,7 @@ Pointers:
     * Token can be sent as Authorization header.
 * We can assign roles to SA.
 * Mount the service token secret on the 3rd party application pod for simpler access. 
+* Sample, under spec:
+```
+serviceAccountName: <service-account-name>
+```
