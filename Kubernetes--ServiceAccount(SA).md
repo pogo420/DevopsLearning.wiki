@@ -7,3 +7,5 @@ Pointers:
     * Secret object is linked to the SA object.
     * Token can be used for auth during kubernetes API call.
     * Token can be sent as Authorization header.
+* We can assign roles to SA.
+* Mount the service token secret on the 3rd party application pod for simpler access. 
