@@ -20,5 +20,7 @@ tolerations:
   effect: "<taint-effect>"
 ```
 * All the above values are in quotes.
-
+* To remove taint(minus at the end).
+```
+kubectl taint node <node-name> <key><operator><value>:<taint-effect>-
 ```
