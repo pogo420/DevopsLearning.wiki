@@ -1,4 +1,4 @@
-Pointers:
+**NodeSelector:**
 * We can force a pod to a certain set of nodes.
 * Nodes can be marked with labels.
 * We can add node selector in pod definition, under `spec`.
@@ -10,4 +10,4 @@ NodeSelector:
 * Adding labels to node
 `kubectl label nodes node-name key=value`
 
-* **Limitations: We can't use "or" operations with labels in node selectors.**
+* *Limitations: We can't use "or" and other complex operations with labels in node selectors.*
