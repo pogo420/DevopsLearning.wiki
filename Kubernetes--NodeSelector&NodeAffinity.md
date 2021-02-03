@@ -11,3 +11,7 @@ NodeSelector:
 `kubectl label nodes node-name key=value`
 
 * *Limitations: We can't use "or" and other complex operations with labels in node selectors.*
+
+**NodeAffinity:**
+* Advance power to force pods to specific types of nodes.
+* 
