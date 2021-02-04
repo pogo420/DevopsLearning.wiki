@@ -14,4 +14,23 @@ NodeSelector:
 
 **NodeAffinity:**
 * Advance power to force pods to specific types of nodes.
-* 
+* Here is the sample under `spec` of pod.
+```
+affinity:
+ nodeAffinity:
+  requiredDuringSchedulingIgnoredDuringExecution:
+   nodeSelectorTerms:
+   - matchExpressions:
+     - key: <key>
+       operator: In
+       values:
+       - val1
+       - val2
+```
+* We have multiple complex operators available.
+* Affinity type:
+
+|DuringScheduling|DuringExecution|comments|
+|---|---|---|
+|Required|Ignored| If no node available with the labels, pods are not executed|
+|Preferred|Ignored| If no node available with the labels, pods are executed in any available nodes|
