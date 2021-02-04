@@ -34,3 +34,6 @@ affinity:
 |---|---|---|
 |Required|Ignored| If no node available with the labels, pods are not executed|
 |Preferred|Ignored| If no node available with the labels, pods are executed in any available nodes|
+
+* During execution: A pod can run on a node but its label changes before finishing. Its fate is determined by that.
+
