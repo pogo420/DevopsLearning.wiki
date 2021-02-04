@@ -24,3 +24,4 @@ tolerations:
 ```
 kubectl taint node <node-name> <key><operator><value>:<taint-effect>-
 ```
+* **Taints are node level restriction, while node affinity is pod level restriction.**
