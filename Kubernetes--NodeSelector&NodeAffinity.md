@@ -38,3 +38,4 @@ affinity:
 
 * During execution: A pod can run on a node but its label changes before finishing. Its fate is determined by that.
 * **Limitations: Labeled node can get unlabeled pods, we need to use combination of taint and affinity for node-pod matching**
+* **Taints are node level restriction, while node affinity is pod level restriction.**
