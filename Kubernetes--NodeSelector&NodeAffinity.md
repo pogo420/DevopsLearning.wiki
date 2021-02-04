@@ -37,4 +37,4 @@ affinity:
 |Required|Required| If no node available with the labels, pods are not executed and executing pod are evicted if nodes are not matching|
 
 * During execution: A pod can run on a node but its label changes before finishing. Its fate is determined by that.
-
+* **Limitations: Labeled node can get unlabeled pods, we need to use combination of taint and affinity for node-pod matching**
