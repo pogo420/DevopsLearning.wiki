@@ -1,4 +1,4 @@
-Pointers:
+Readiness Pointers:
 * We can define the ready condition of a pod. When pod is created or recreated.
 * Prevents service to send requests to pods whose underlying application is warming up.
 * Types of readiness probe.
