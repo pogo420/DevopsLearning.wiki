@@ -34,4 +34,7 @@ readinessProbe:
 ```
 
 **Liveness Pointers:**
-* l
+* Similar to readiness probe.
+* Its for running containers whose internal app is failing.
+* Container is not able to detect the issue.
+* Just replace with `livenessProbe`, all keys are exactly same as `readinessProbe`
