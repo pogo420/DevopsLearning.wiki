@@ -11,6 +11,10 @@ readinessProbe:
   httpGet:
     path: /url
     port: 8080
+  initialDelaySeconds: 8  # delay we will give before probing.
+  periodSonds: 5  # how often we will probe
+  failureThresold: 8  # how many times we will test after failure
+ 
 ```
 * tcp samples:
 ```
