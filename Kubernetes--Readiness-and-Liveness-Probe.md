@@ -5,7 +5,7 @@
    * http test endpoint response.
    * custom script that will run in a container and exit successfully.
    * tcp socket is listening.
-* Under `spec` of prod definitions add `readinessProbe`
+* Under `containers` of prod definitions add `readinessProbe`
 * K8 will set the pod status ready after it get positive response from `readinessProbe`
 * http samples:
 ```
