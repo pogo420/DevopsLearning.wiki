@@ -1,5 +1,5 @@
 Pointers:
-* We can define the ready condition of a pod.
+* We can define the ready condition of a pod. When pod is created or recreated.
    * http test endpoint response.
    * custom script that will run in a container and exit successfully.
    * tcp socket is listening.
