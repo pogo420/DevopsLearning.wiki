@@ -1,5 +1,6 @@
 Pointers:
 * We can have multiple containers in a pod.
+* for multi container pod to view logs `kubectl logs -f <pod_name> <conatiner_name>`
 * With multi containers there are different patterns:
     * Ambassador.
     * Adapter.
