@@ -1,6 +1,6 @@
 **Getting info:**
 
-* `kubectl get <pods|deployment|service|jobs|others objects> object_name  --selector key=value`
+* `kubectl get <pods|deployment|service|jobs|others objects> object_name  --selector key1=value1,key2=value2`
 * Add `-o wide` flag for more details.
 
 **Edit existing infrastructure**
