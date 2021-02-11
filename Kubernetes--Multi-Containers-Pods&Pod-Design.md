@@ -14,3 +14,10 @@ Pointers:
 * Adapter:
     
 * Ambassador:
+---
+* Pod design:
+    * Labels are used to group pods/objects.
+    * Labels are defined under metadata as key: value
+    * Selectors are used to match labels.
+    * Annotations under metadata is used for additional information.
+   
