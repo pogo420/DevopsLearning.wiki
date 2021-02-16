@@ -11,7 +11,8 @@ spec:
   completions: 3 # Total pods till end.
   parallelism: 3 # Parallel instance of jobs.
   template:
-    ...
+    spec:
+      ...
 ```
 * format for CronJobs:
 ```
@@ -26,5 +27,6 @@ spec:
      completions: 3 # Total pods till end.
      parallelism: 3 # Parallel instance of jobs.
      template:
-       ...
+       spec:
+         ...
 ```
