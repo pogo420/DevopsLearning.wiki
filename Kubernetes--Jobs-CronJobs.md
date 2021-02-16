@@ -1,7 +1,7 @@
 Pointers:
 * Perfect for batch processing.
 * `CronJobs` can be scheduled.
-* format:
+* format for jobs:
 ```
 apiVersion: 
 kind:
@@ -12,4 +12,19 @@ spec:
   parallelism: 3 # Parallel instance of jobs.
   template:
     ...
+```
+* format for CronJobs:
+```
+apiVersion: 
+kind:
+metadata:
+  name:
+spec:
+  schedule: "   "
+  jobTemplate:
+    spec:
+     completions: 3 # Total pods till end.
+     parallelism: 3 # Parallel instance of jobs.
+     template:
+       ...
 ```
