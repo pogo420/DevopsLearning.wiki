@@ -15,6 +15,5 @@ spec:
       port: # port of service in a cluster, inside node.
       nodePort: # port of node for external world
   selectors:
-    labels:
-      <key>:<value>
+    <key>:<value>
  ```
