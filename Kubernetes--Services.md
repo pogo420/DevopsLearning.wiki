@@ -1,6 +1,7 @@
 Pointers:
 * Enables intra-pod communication. 
 * All replicas of pod are connected to a service. Pod are recreated by service is independent of pod lifecycle.
+* Service does routing for all cases: single pod, multi pod single node or multi pod multi node.
 * Service types:
     * NodePort: Does mapping of port on node(external world): port on pod. External node -> 30,000 to 32,767. 
  ```
