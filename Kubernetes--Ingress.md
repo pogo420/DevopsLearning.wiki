@@ -48,3 +48,7 @@ spec:
 
 * We can have multiple paths under a host as well like abc.com, abc.com/analytics, abc.com/test etc.
 * We can have multiple sub domains(host) under rules as well like abc.com, analytics.abc.com, test.abc.com etc.
+
+**How to influence ingress controller via ingress resource**
+* We can use annotations under ingress metadata for that.
+* For overriding the user url we can using `rewrite-target` annotations.(In some scenarios the exposed URL in the backend service differs from the specified path in the Ingress rule.)
