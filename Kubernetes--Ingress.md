@@ -1,7 +1,10 @@
-Pointers:
-
+## Intro:
+* Sophisticated approach for external user traffic.
 * External service: ip, port, http
 * Ingress. https + domain (We define rules, http forwarding to internal service)
+* Ingress has two flavors
+   * controller(Third Party, Executor of resource logic)
+   * resources( builtin, defining routing path(Traffic to service).  
 
 |Flow is|
 |---|
@@ -11,6 +14,10 @@ Pointers:
 |app service|
 |pod|
 
+## Ingress controller
+oop
+
+## Ingress resource
 **How to add https?**
 * Create a tls secret. 
 * reference in ingress config(Under specs with host details).
