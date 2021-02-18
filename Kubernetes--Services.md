@@ -5,7 +5,7 @@ Pointers:
 * Service types:
     * NodePort: Does mapping of port on node(external world): port on pod. External node -> 30,000 to 32,767. App is accessed by `http:any_node_ip:port`
     * ClusterIp: For communication of internal group of pods. Micro services.
-    * LoadBalancer: Similar to node port, but creates a external ip(Proxy) for all traffic. User doesn't have to use nodeip. Proxy routes all traffic to GKE.
+    * LoadBalancer: Similar to node port, additionally creates a external ip(Proxy) for all traffic. User doesn't have to use nodeip. Proxy routes all traffic to GKE.
  ```
 apiVersion:
 kind: NodePort
