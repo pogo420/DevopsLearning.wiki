@@ -1,5 +1,5 @@
 ## Intro:
-* Sophisticated approach for external user traffic.
+* Sophisticated approach for external user traffic. All the logic in K8.
 * External service: ip, port, http
 * Ingress. https + domain (We define rules, http forwarding to internal service)
 * Ingress has two flavors
