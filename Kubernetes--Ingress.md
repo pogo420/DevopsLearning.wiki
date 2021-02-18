@@ -4,7 +4,7 @@
 * Ingress. https + domain (We define rules, http forwarding to internal service)
 * Ingress has two flavors
    * controller(Third Party, Executor of resource logic)
-   * resources( builtin, defining routing path(Traffic to service).  
+   * resources( builtin, defining routing path(Traffic to service), rules).  
 
 |Flow is|
 |---|
