@@ -15,7 +15,14 @@
 |pod|
 
 ## Ingress controller
-oop
+* create deployment with `nginix-ingress-controller` image.
+* Supply:
+    * nginix path for startup.
+    * config map to supply env variables.
+    * env variable: POD_NAME and POD_NAMESPACE.
+    * HTTP and HTTPS ports.
+    * Service to expose the ingress controller to external world.
+    * Service Account is needed: Monitor K8 cluster for change in ingress resources and change server configuration accordingly. 
 
 ## Ingress resource
 **How to add https?**
