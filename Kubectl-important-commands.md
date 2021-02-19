@@ -50,6 +50,7 @@
 * `kubectl create deployment <deployment-name> --image=image_name --dry-run=client -o yaml`
 * `kubectl create deployment <deployment-name> --image=image_name --port=port-number --expose --dry-run=client -o yaml` (Creates deployment + service).
 * `kubectl create service <clusterip or loadbalancer> <service-name> --tcp=port --dry-run=client -o yaml`
+* `kubectl expose deployment -n <name-space> <deployment_name> --type=<NodePort/LoadBalancer> --port=<> --name=service_name --dry-run=client -o yaml`
 
 **Creating secret from file:**
 * `kubectl create secret generic <secret-name> --from-file </path/to/secret/file>`
