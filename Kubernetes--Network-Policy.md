@@ -4,6 +4,7 @@
 * If we allow a ingress to a pod, the response from the pod is allowed automatically.
 * By default it applies for all pods in all namespace (matching labels).
 * We need to mention `namespaceSelector` under `ingress -> from`
+* If `podSelector` under `ingress -> from` is missing  and only `namespaceSelector` is present, then all pods under namespace can call the pod(Linked with network policy).
 * Sample:
 ```
 apiVersion:
