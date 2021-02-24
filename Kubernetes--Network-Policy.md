@@ -18,6 +18,7 @@ spec:
 
   policyTypes:
   - Ingress
+  - Egress
 
   ingress:
   - from:
@@ -31,4 +32,12 @@ spec:
     ports:
     - protocol: TCP
       port: 3306
+
+   egress:
+   - to:
+     - ipBlock:
+         cicd: 192.168.5.10/32
+     ports: 
+       - protocol: TCP
+         port: 80
 ```
