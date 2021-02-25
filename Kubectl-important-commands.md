@@ -6,6 +6,17 @@
 **Edit existing infrastructure**
 * `kubectl <object_type> <object_id_or_name>`
 
+**Shortcuts**
+* po -> pod
+* rs -> replicaset
+* deploy -> deployments 
+* svc -> service 
+* ns -> namespace
+* netpol -> network policies
+* pv -> persistent volume
+* pvc -> persistent volume claim
+* sa -> service account
+
 **Local validation of configs**
 
 * use `--dry-run=client` in commands.
