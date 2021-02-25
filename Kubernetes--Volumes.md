@@ -8,3 +8,7 @@ Pointers:
 * Can't be namespaced.
 * volumes can be remote or local.
 * We can define persistence volumes using config file.
+* Pod -> PVC -> PV -> Physical storage.
+* PVC is kind of request for PV(You might to get successful response).
+* PV is actually creating physical storage.
+ 
