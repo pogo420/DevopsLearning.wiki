@@ -1,4 +1,5 @@
 Pointers:
+* Used for data persistence. 
 * Types of volume:
    * Persistent volume.
    * Persistent volume claim.
