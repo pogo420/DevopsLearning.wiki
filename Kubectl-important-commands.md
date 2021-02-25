@@ -17,6 +17,9 @@
 * pvc -> persistent volume claim
 * sa -> service account
 
+**Setting context and namespace**
+* `kubectl config set-context <context-name> --namespace=<namespace_name>`
+
 **Local validation of configs**
 
 * use `--dry-run=client` in commands.
