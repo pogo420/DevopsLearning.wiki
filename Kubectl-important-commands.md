@@ -66,5 +66,6 @@
 * `kubectl create service <clusterip or loadbalancer> <service-name> --tcp=port --dry-run=client -o yaml`
 * `kubectl expose deployment -n <name-space> <deployment_name> --type=<NodePort/LoadBalancer> --port=<> --name=service_name --dry-run=client -o yaml`
 * `kubectl run nginx -image=nginx --restart=Never --port=80 --namespace=myname --command --serviceaccount=mysa1 --env=HOSTNAME=local --labels=bu=finance,env=dev  --requests='cpu=100m,memory=256Mi' --limits='cpu=200m,memory=512Mi' --dry-run -o yaml`
+
 **Creating secret from file:**
 * `kubectl create secret generic <secret-name> --from-file </path/to/secret/file>`
