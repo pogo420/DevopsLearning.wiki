@@ -1,7 +1,7 @@
 Pointers:
 * Taint is used to restrict certain type of pods to land on a node.
 * If a pod is tolerant to a taint, it can be executed in that node.
-* A tainted node does not mean a tolerant pod will be executed in that, its only restricts execution of non tolerant pod.
+* A tainted node only restricts execution of non tolerant pod.
 * A tolerant pod can be executed in untainted node as well.
 * Enabling a node as tainted:
 ```
