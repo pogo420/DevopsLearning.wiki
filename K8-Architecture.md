@@ -10,8 +10,8 @@ Cluster is collection of multiple nodes.
 
 3 processes are installed in each nodes:
 - container runtime. 
-- kubelet: scheduling + running + starting pods based on configuration. Allocating resources(storage + compute) for pod.
-- kube proxy: forwards requests from service to pods.
+- kubelet: **_scheduling + running + starting pods based on configuration. Allocating resources(storage + compute) for pod_**.
+- kube proxy: **_forwards requests from service to pods._**
 
 Master nodes takes care of all managing:
 * Api server: Query + Updates + Create request.
