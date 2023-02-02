@@ -24,7 +24,7 @@
      * K8 component for external traffic, takes care of protocols , security.
    * ConfigMap:
      * For external configuration of data used in pods.
-     * pods can can reference those values, we dot have to rebuild pods if config changes.
+     * pods can can reference those values, we don't have to rebuild pods if config changes.
    * Secret:
      * To save encrypted data like values, files etc.
      * reference in applications.
