@@ -9,7 +9,7 @@
 * default.
 
 **Features of Namespace**
-* We can not share `configmap` and `secret` between namespace.
+* We can not share `configmap` and `secret` between namespace(Same component in different namespace can have same reference).
 * We can only share `service`.
 
 **How to create resources in a namespace?**
