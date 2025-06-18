@@ -10,6 +10,14 @@
 |Anonymous Volume| Its created by docker itself in `/var/lib/docker/volumes/`|
 |Named Volume(Used in production)|Its created by docker itself in `/var/lib/docker/volumes/` using the name given|
 
+**Docker CMD vs Entrypoint**
+* TODO
+
+**Docker Scratch**
+* TODO
+
+**Docker Multi stage pipelines**
+* 
 
 **Docker Best Practices**
 * `apt-get update && apt-get install -y software`, they must be in same line. 
@@ -39,4 +47,3 @@ if update is in separate line it might be cached.
     * `user user_name`, after that all commands will run in non root mode.
          * `USER newuser`
 `           WORKDIR /home/newuser`
-
