@@ -17,7 +17,7 @@
 * TODO
 
 **Docker Multi stage pipelines**
-* 
+* TODO
 
 **Docker Best Practices**
 * `apt-get update && apt-get install -y software`, they must be in same line. 
