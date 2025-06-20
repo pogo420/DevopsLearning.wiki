@@ -14,7 +14,20 @@
 * TODO
 
 **Docker Scratch**
-* TODO
+* Reserver keyword in docker.
+* It's container from scratch. Gives full control.
+* Pros: Less noise Cons: Binary has to complete.
+* Example(Assuming binary is complete, no dependencies):
+
+```
+FROM scratch
+ADD hello /
+CMD ["/hello"]
+```
+* Usually computer programs have following dependencies:
+   * Programming language runtime
+   * Dynamically linked C libraries
+   * CA certificates
 
 **Docker Multi stage pipelines**
 * TODO
