@@ -11,7 +11,22 @@
 |Named Volume(Used in production)|Its created by docker itself in `/var/lib/docker/volumes/` using the name given|
 
 **Docker CMD vs Entrypoint**
-* TODO
+* Following table will summarize:
+
+| CMD | Entrypoint |
+|-|-|
+| Can be overridden | Can NOT be overridden completely |
+| Arguments of docker run replaces this | Arguments of docker run appends to  this|
+
+* Combining both is good. Primary command can be in ENTRYPOINT while optional flags can be in CMD.
+* Example:
+
+```
+ENTRYPOINT ["/usr/bin/my-app"]
+CMD ["--config", "/etc/my-app/default.conf"]
+```
+* We can change the optional flags in docker run: `docker run my-image --config /etc/my-app/custom.conf` 
+
 
 **Docker Scratch**
 * Reserver keyword in docker.
