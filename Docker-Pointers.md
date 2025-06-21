@@ -30,7 +30,31 @@ CMD ["/hello"]
    * CA certificates
 
 **Docker Multi stage pipelines**
-* TODO
+* Docker files with multiple FROM statement.
+* Each FROM instruction can use a different base, and each of them begins a new stage of the build. 
+* We can selectively copy artifacts from one stage to another, leaving behind everything we don't want in the final image.
+* Example:
+
+```
+# syntax=docker/dockerfile:1
+FROM golang:1.24
+WORKDIR /src
+COPY <<EOF ./main.go
+package main
+
+import "fmt"
+
+func main() {
+  fmt.Println("hello, world")
+}
+EOF
+RUN go build -o /bin/hello ./main.go
+
+FROM scratch
+COPY --from=0 /bin/hello /bin/hello
+CMD ["/bin/hello"]
+```
+* [Reference](https://docs.docker.com/build/building/multi-stage/)
 
 **Docker Best Practices**
 * `apt-get update && apt-get install -y software`, they must be in same line. 
