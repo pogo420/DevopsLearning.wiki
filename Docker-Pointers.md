@@ -10,7 +10,7 @@
 |Anonymous Volume| Its created by docker itself in `/var/lib/docker/volumes/`|
 |Named Volume(Used in production)|Its created by docker itself in `/var/lib/docker/volumes/` using the name given|
 
-**Docker CMD vs Entrypoint**
+**Docker CMD vs Entrypoint:**
 * Following table will summarize:
 
 | CMD | Entrypoint |
@@ -28,7 +28,7 @@ CMD ["--config", "/etc/my-app/default.conf"]
 * We can change the optional flags in docker run: `docker run my-image --config /etc/my-app/custom.conf` 
 
 
-**Docker Scratch**
+**Docker Scratch:**
 * Reserver keyword in docker.
 * It's container from scratch. Gives full control.
 * Pros: Less noise Cons: Binary has to complete.
@@ -44,7 +44,7 @@ CMD ["/hello"]
    * Dynamically linked C libraries
    * CA certificates
 
-**Docker Multi stage pipelines**
+**Docker Multi stage pipelines:**
 * Docker files with multiple FROM statement.
 * Each FROM instruction can use a different base, and each of them begins a new stage of the build. 
 * We can selectively copy artifacts from one stage to another, leaving behind everything we don't want in the final image.
@@ -71,7 +71,7 @@ CMD ["/bin/hello"]
 ```
 * [Reference](https://docs.docker.com/build/building/multi-stage/)
 
-**Docker Best Practices**
+**Docker Best Practices:**
 * `apt-get update && apt-get install -y software`, they must be in same line. 
 if update is in separate line it might be cached.
 * ***Use COPY over ADD***, using ADD increases complexity in docker file. ADD does extract as well, applies more checks can be slow.
@@ -85,7 +85,7 @@ if update is in separate line it might be cached.
 * ENV and EXPOSE should be declared before we use it or end of docker file.
 * ***Volumes during run not during build.***
 
-**Docker security**
+**Docker security:**
 * Docker host and container share same kernel.
 * Processes running in container can be seen in host with different user and process id.
 * We can mention USER <username> in docker file to make the user predictable.
